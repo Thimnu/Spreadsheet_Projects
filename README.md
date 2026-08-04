@@ -7,7 +7,7 @@ The actions carried out include:
 - Data transformation
     - Data cleaning
     - Data analysis
-    - Conditional formatting
+- Conditional formatting
 - Formulas
 - Filters
 - Searches/ Extractions
